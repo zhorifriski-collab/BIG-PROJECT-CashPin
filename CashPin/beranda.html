@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beranda | CashPin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="beranda">
+<header class="atas"><div class="wadah atas-isi">
+<a class="logo" href="beranda.html">Cash<span>Pin</span></a>
+<button class="menu-btn" id="menuToggle" aria-label="Buka menu"><i></i><i></i><i></i></button>
+<nav id="mainNav"><a class="aktif" href="beranda.html">Beranda</a><a href="tambah.html">Tambah</a><a href="riwayat.html">Riwayat</a><a href="anggaran.html">Anggaran</a><a href="target.html">Target</a><a href="laporan.html">Laporan</a><a href="dompet.html">Dompet</a><a href="profil.html">Profil</a><a class="nav-keluar" href="login.html">Keluar</a></nav>
+</div></header>
+<main class="wadah halaman">
+<div class="judul"><h1>Beranda</h1><p id="sapa"></p></div>
+<section class="kartu-biru"><small>Saldo Anda</small><h2 id="saldo"></h2>
+<div class="dua"><div><small>Total Pemasukan</small><b id="masuk"></b></div><div><small>Total Pengeluaran</small><b id="keluar"></b></div></div></section>
+<section class="grid g-isi">
+<div class="kartu"><div class="kartu-atas"><h3>Transaksi Terbaru</h3><a href="riwayat.html">Lihat semua</a></div><div id="terbaru"></div></div>
+<div class="kartu"><h3>Menu Aplikasi</h3><ul class="menu-daftar">
+<li><a href="tambah.html"><b>01</b>Tambah Transaksi</a></li>
+<li><a href="riwayat.html"><b>02</b>Riwayat Transaksi</a></li>
+<li><a href="anggaran.html"><b>03</b>Anggaran</a></li>
+<li><a href="target.html"><b>04</b>Target Tabungan</a></li>
+<li><a href="laporan.html"><b>05</b>Laporan</a></li>
+<li><a href="dompet.html"><b>06</b>Dompet</a></li>
+<li><a href="profil.html"><b>07</b>Profil</a></li>
+</ul></div>
+</section>
+</main>
+<footer class="kaki"><div class="wadah"><b>CashPin</b> Aplikasi pintar untuk mengelola keuangan pribadi agar lebih teratur, terkontrol, dan terencana.</div></footer>
+<script src="js/app.js"></script>
+</body>
+</html>

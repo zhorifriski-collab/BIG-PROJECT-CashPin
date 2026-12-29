@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tambah Transaksi | CashPin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="tambah">
+<header class="atas"><div class="wadah atas-isi">
+<a class="logo" href="beranda.html">Cash<span>Pin</span></a>
+<button class="menu-btn" id="menuToggle" aria-label="Buka menu"><i></i><i></i><i></i></button>
+<nav id="mainNav"><a href="beranda.html">Beranda</a><a class="aktif" href="tambah.html">Tambah</a><a href="riwayat.html">Riwayat</a><a href="anggaran.html">Anggaran</a><a href="target.html">Target</a><a href="laporan.html">Laporan</a><a href="dompet.html">Dompet</a><a href="profil.html">Profil</a><a class="nav-keluar" href="login.html">Keluar</a></nav>
+</div></header>
+<main class="wadah halaman">
+<div class="judul"><h1>Tambah Transaksi</h1><p>Catat pemasukan atau pengeluaranmu.</p></div>
+<div class="kartu form-kartu">
+<form id="formTambah" novalidate>
+<div class="pilih"><button type="button" id="btnKeluar" class="on">Pengeluaran</button><button type="button" id="btnMasuk">Pemasukan</button></div>
+<div class="form-2">
+<div><label for="nominal">Nominal</label><input id="nominal" inputmode="numeric" placeholder="Rp 0" autocomplete="off"></div>
+<div><label for="kategori">Kategori</label><select id="kategori"><option>Makanan</option><option>Transport</option><option>Belanja</option><option>Hiburan</option><option>Tagihan</option><option>Lainnya</option><option>Pemasukan</option></select></div>
+<div><label for="tanggal">Tanggal</label><input id="tanggal" type="date"></div>
+<div><label for="catatan">Catatan</label><input id="catatan" placeholder="Contoh: makan siang" maxlength="100"></div>
+</div>
+<p class="pesan" id="pesan" role="status"></p>
+<button class="tombol" type="submit">Simpan Transaksi</button>
+</form></div>
+</main>
+<footer class="kaki"><div class="wadah"><b>CashPin</b> Aplikasi pintar untuk mengelola keuangan pribadi agar lebih teratur, terkontrol, dan terencana.</div></footer>
+<script src="js/app.js"></script>
+</body>
+</html>

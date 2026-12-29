@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anggaran | CashPin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="anggaran">
+<header class="atas"><div class="wadah atas-isi">
+<a class="logo" href="beranda.html">Cash<span>Pin</span></a>
+<button class="menu-btn" id="menuToggle" aria-label="Buka menu"><i></i><i></i><i></i></button>
+<nav id="mainNav"><a href="beranda.html">Beranda</a><a href="tambah.html">Tambah</a><a href="riwayat.html">Riwayat</a><a class="aktif" href="anggaran.html">Anggaran</a><a href="target.html">Target</a><a href="laporan.html">Laporan</a><a href="dompet.html">Dompet</a><a href="profil.html">Profil</a><a class="nav-keluar" href="login.html">Keluar</a></nav>
+</div></header>
+<main class="wadah halaman">
+<div class="judul"><h1>Anggaran</h1><p>Tetapkan batas pengeluaran per kategori untuk bulan ini.</p></div>
+<section class="grid g3">
+<div class="kartu angka"><small>Total Anggaran</small><h2 id="totalBatas"></h2></div>
+<div class="kartu angka"><small>Terpakai</small><h2 class="keluar" id="totalPakai"></h2></div>
+<div class="kartu angka"><small>Sisa</small><h2 class="masuk" id="sisa"></h2></div>
+</section>
+<div class="kartu form-kartu"><h3>Atur Batas Pengeluaran</h3>
+<form id="formAnggaran" novalidate>
+<div class="form-2">
+<div><label for="kategoriAng">Kategori</label><select id="kategoriAng"></select></div>
+<div><label for="batas">Batas per bulan</label><input id="batas" inputmode="numeric" placeholder="Rp 0" autocomplete="off"></div>
+</div>
+<p class="pesan" id="pesan" role="status"></p>
+<small>Kosongkan atau isi Rp 0 untuk menghapus batas.</small><br>
+<button class="tombol" type="submit">Simpan Batas</button>
+</form></div>
+<div class="grid g2" id="daftar"></div>
+</main>
+<footer class="kaki"><div class="wadah"><b>CashPin</b> Aplikasi pintar untuk mengelola keuangan pribadi agar lebih teratur, terkontrol, dan terencana.</div></footer>
+<script src="js/app.js"></script>
+</body>
+</html>

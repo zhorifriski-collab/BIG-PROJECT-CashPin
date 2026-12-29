@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login | CashPin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="login">
+<div class="login">
+<div class="login-kiri"><h1>Cash<br><span>Pin</span></h1><p>Aplikasi pintar untuk mengelola keuangan pribadi agar lebih teratur, terkontrol, dan terencana.</p></div>
+<div class="login-kanan">
+<h2 id="judul">Masuk ke akunmu</h2>
+<form id="formLogin" novalidate>
+<div id="barisNama" hidden><label for="nama">Nama</label>
+<input id="nama" placeholder="Nama lengkap" autocomplete="name" maxlength="50"></div>
+<label for="email">Email atau nomor HP</label>
+<input id="email" placeholder="nama@email.com" autocomplete="username">
+<label for="pass">Password</label>
+<input id="pass" type="password" placeholder="Minimal 6 karakter" autocomplete="current-password">
+<div class="lupa" id="barisLupa"><a href="lupa.html">Lupa password?</a></div>
+<p class="pesan" id="pesan" role="alert"></p>
+<button class="tombol" id="btnKirim" type="submit">Masuk</button>
+</form>
+<small id="ketMode">Belum punya akun? <a href="#" id="gantiMode">Daftar</a></small>
+</div>
+</div>
+<script src="js/app.js"></script>
+</body>
+</html>
